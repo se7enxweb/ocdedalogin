@@ -1,7 +1,7 @@
 {
     "name": "opencontent/ocdedalogin-ls",
-    "description": "OpenContent DedaLogin extension",
-    "type": "ezpublish-legacy-extension",
+    "description": "OpenContent DedaLogin extension Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -16,6 +16,7 @@
         "lcobucci/jwt": "3.*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ocdedalogin"
     }
 }
